@@ -29,7 +29,7 @@ app.post('/user', (req, res) => {
   const { name, email } = req.body; 
   if (!name) return res.status(400).send("Name is required!");
   if (!email) return res.status(400).send("Email is required!");
-    res.json({ message: `Hello, ${name}`})
+    res.json({ message: `Hello, ${name}, Your email is ${email}`})
 });
 
 app.get('/user/:id', (req, res) => {
